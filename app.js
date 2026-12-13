@@ -160,6 +160,56 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- INTEGRACIÓN DE PERSISTENCIA EN DISCO Y API DE SERVIDOR NODE.JS ---
     let serverAvailable = false;
+    function applyStoreDataToLocalStorage(data) {
+        if (!data) return;
+        if (data.gravity_inventory) {
+            localStorage.setItem('gravity_inventory', JSON.stringify(data.gravity_inventory));
+        }
+        if (data.custom_products) {
+            localStorage.setItem('custom_products', JSON.stringify(data.custom_products));
+        }
+        if (data.custom_images) {
+            for (const [k, val] of Object.entries(data.custom_images)) {
+                localStorage.setItem(`custom_image_${k}`, val);
+            }
+        }
+        if (data.custom_prices) {
+            for (const [k, val] of Object.entries(data.custom_prices)) {
+                localStorage.setItem(`price_${k}`, val);
+            }
+        }
+        if (data.custom_descriptions) {
+            for (const [k, val] of Object.entries(data.custom_descriptions)) {
+                localStorage.setItem(`desc_${k}`, val);
+            }
+        }
+        if (data.deleted_factory_products) {
+            localStorage.setItem('deleted_factory_products', JSON.stringify(data.deleted_factory_products));
+        }
+        if (data.disabled_products) {
+            localStorage.setItem('disabled_products', JSON.stringify(data.disabled_products));
+        }
+        if (data.custom_telemetry) {
+            for (const [k, val] of Object.entries(data.custom_telemetry)) {
+                localStorage.setItem(`telemetry_${k}`, JSON.stringify(val));
+            }
+        }
+    }
+
+    function fetchStaticJsonSync(filePath) {
+        try {
+            const req = new XMLHttpRequest();
+            req.open('GET', `${filePath}?t=${Date.now()}`, false);
+            req.send(null);
+            if (req.status === 200 && req.responseText) {
+                return JSON.parse(req.responseText);
+            }
+        } catch (err) {
+            // Archivo opcional o entorno file://
+        }
+        return null;
+    }
+
     try {
         const xhr = new XMLHttpRequest();
         xhr.open('GET', '/api/store-data?t=' + Date.now(), false); // Petición síncrona inmediata con cache buster
@@ -168,42 +218,25 @@ document.addEventListener('DOMContentLoaded', () => {
             const data = JSON.parse(xhr.responseText);
             serverAvailable = true;
             console.log("🔌 Sincronizado exitosamente con el servidor de disco local.");
-
-            if (data.gravity_inventory) {
-                localStorage.setItem('gravity_inventory', JSON.stringify(data.gravity_inventory));
-            }
-            if (data.custom_products) {
-                localStorage.setItem('custom_products', JSON.stringify(data.custom_products));
-            }
-            if (data.custom_images) {
-                for (const [k, val] of Object.entries(data.custom_images)) {
-                    localStorage.setItem(`custom_image_${k}`, val);
-                }
-            }
-            if (data.custom_prices) {
-                for (const [k, val] of Object.entries(data.custom_prices)) {
-                    localStorage.setItem(`price_${k}`, val);
-                }
-            }
-            if (data.custom_descriptions) {
-                for (const [k, val] of Object.entries(data.custom_descriptions)) {
-                    localStorage.setItem(`desc_${k}`, val);
-                }
-            }
-            if (data.deleted_factory_products) {
-                localStorage.setItem('deleted_factory_products', JSON.stringify(data.deleted_factory_products));
-            }
-            if (data.disabled_products) {
-                localStorage.setItem('disabled_products', JSON.stringify(data.disabled_products));
-            }
-            if (data.custom_telemetry) {
-                for (const [k, val] of Object.entries(data.custom_telemetry)) {
-                    localStorage.setItem(`telemetry_${k}`, JSON.stringify(val));
-                }
-            }
+            applyStoreDataToLocalStorage(data);
         }
     } catch (e) {
-        console.warn("⚠️ Servidor de disco no disponible (ejecución estática autónoma). Se usará LocalStorage del navegador.");
+        // Continuar con respaldo estático
+    }
+
+    if (!serverAvailable) {
+        console.log("🌐 Modo estático (GitHub Pages / hosting gratuito): cargando catálogo desde archivos JSON...");
+        const staticData = {
+            custom_products: fetchStaticJsonSync('custom_products.json'),
+            custom_images: fetchStaticJsonSync('custom_images.json'),
+            gravity_inventory: fetchStaticJsonSync('gravity_inventory.json'),
+            custom_prices: fetchStaticJsonSync('custom_prices.json'),
+            custom_descriptions: fetchStaticJsonSync('custom_descriptions.json'),
+            deleted_factory_products: fetchStaticJsonSync('deleted_factory_products.json'),
+            disabled_products: fetchStaticJsonSync('disabled_products.json'),
+            custom_telemetry: fetchStaticJsonSync('custom_telemetry.json')
+        };
+        applyStoreDataToLocalStorage(staticData);
     }
 
     // Limpieza de claves residuales de localStorage para forzar inicio en público en clientes existentes
@@ -215,6 +248,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Configuración central de WhatsApp (Ingresar el número del taller con código de país, ej: 5491100000000)
     const WHATSAPP_PHONE = '5493434483188';
+
+    function buildProductWhatsappUrl(productName, friendlyColor) {
+        const cleanColor = friendlyColor && friendlyColor !== 'S/C' ? `\n🎨 Color de interés: *${friendlyColor}*` : '';
+        const text = `¡Hola Gravity 3D! 🚀 Vi *${productName}* en el catálogo y me gustaría consultar precio y disponibilidad.${cleanColor}\n¡Muchas gracias!`;
+        return `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(text)}`;
+    }
 
     // Código Mayorista / Venta al Público (+40% por defecto)
     let wholesaleCodeEntered = sessionStorage.getItem('wholesaleCodeEntered') === 'true';
@@ -808,6 +847,21 @@ document.addEventListener('DOMContentLoaded', () => {
         // Aplicar estado inicial de la tarjeta
         applyActiveUI(products[key].active);
 
+        // Inyectar o actualizar botón directo de consulta por WhatsApp en la tarjeta
+        const detailsContainer = cardParent ? cardParent.querySelector('.product-main-details') : null;
+        let waConsultBtn = detailsContainer ? detailsContainer.querySelector('.btn-consult-whatsapp') : null;
+        if (detailsContainer && !waConsultBtn) {
+            waConsultBtn = document.createElement('a');
+            waConsultBtn.className = 'btn-consult-whatsapp';
+            waConsultBtn.target = '_blank';
+            waConsultBtn.rel = 'noopener noreferrer';
+            waConsultBtn.innerHTML = '<i class="fa-brands fa-whatsapp"></i> Consultar al vendedor';
+            detailsContainer.appendChild(waConsultBtn);
+        }
+        if (waConsultBtn) {
+            waConsultBtn.href = buildProductWhatsappUrl(products[key].name, products[key].friendlyColor);
+        }
+
         checkbox.addEventListener('change', () => {
             products[key].active = checkbox.checked;
             applyActiveUI(checkbox.checked);
@@ -830,6 +884,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 products[key].color = selectedColor;
                 products[key].friendlyColor = friendlyName;
                 colorNameText.textContent = friendlyName;
+                if (waConsultBtn) {
+                    waConsultBtn.href = buildProductWhatsappUrl(products[key].name, friendlyName);
+                }
 
                 updateTotalOrder();
             });
@@ -877,7 +934,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     maximumFractionDigits: 0
                 }).format(subtotal);
 
-                // Renderizar línea en el resumen lateral con identificador de destino para scroll interactivo
+                // Renderizar línea en el resumen lateral con identificador de destino para scroll interactivo (sin precios)
                 activeItemsHtml += `
                     <div class="summary-item-line animate-pulse" data-target-product-key="${key}" style="cursor: pointer;" title="Hacer clic para ubicar este producto en la Boutique">
                         <div class="summary-item-top">
@@ -886,16 +943,14 @@ document.addEventListener('DOMContentLoaded', () => {
                         </div>
                         <div class="summary-item-sub">
                             <span>Color: <strong>${prod.friendlyColor}</strong></span>
-                            <span style="float: right;">Subtotal: ${formattedSubtotal}</span>
                         </div>
                     </div>
                 `;
 
-                // Añadir línea para la plantilla de WhatsApp
+                // Añadir línea para la plantilla de WhatsApp (sin precios, directo al vendedor)
                 whatsappProductLines += `📦 *${prod.name}*\n` +
                                         `   🎨 Color: ${prod.friendlyColor}\n` +
-                                        `   🔢 Cantidad: ${prod.qty} unidad(es)\n` +
-                                        `   💵 Subtotal: ${formattedSubtotal}\n\n`;
+                                        `   🔢 Cantidad: ${prod.qty} unidad(es)\n\n`;
             }
         }
 
@@ -945,11 +1000,10 @@ document.addEventListener('DOMContentLoaded', () => {
         totalPriceDisplay.textContent = formattedTotal;
 
         if (btnOrder) {
-            // Configurar enlace a WhatsApp
-            const messageText = `¡Hola Gravity 3D! 🚀 Me encantaría realizar el siguiente pedido premium:\n\n` +
+            // Configurar enlace a WhatsApp (consulta directa sin precios)
+            const messageText = `¡Hola Gravity 3D! 🚀 Me interesan los siguientes productos del catálogo y quisiera consultar precio y disponibilidad:\n\n` +
                                 whatsappProductLines +
-                                `💳 *Total General:* ${formattedTotal} ARS\n\n` +
-                                `Quedo atento para coordinar el método de pago y el envío. ¡Muchas gracias!`;
+                                `Quedo atento para coordinar cotización, pago y envío. ¡Muchas gracias!`;
 
             const encodedMessage = encodeURIComponent(messageText);
             btnOrder.href = `https://wa.me/${WHATSAPP_PHONE}?text=${encodedMessage}`;
