@@ -486,5 +486,101 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "custom_1797225264986",
+    "name": "San José con el Niño Jesús — Escultura 3D",
+    "desc": "El protector del hogar, la familia y el trabajo, plasmado en una pieza cálida y llena de devoción. Escultura de San José impresa en 3D sosteniendo al Niño Jesús y su tradicional vara florida de azucenas sobre base de piedra. Ideal para tu altar familiar, taller u oficina, o como un regalo cargado de bendición. ¡Consultá tamaños, colores y acabados disponibles!",
+    "price": 0,
+    "collectionId": "arte-sacro",
+    "collectionName": "Arte Sacro",
+    "categoryBadge": "Arte Sacro 3D",
+    "photo": "images/uploads/custom_image_custom_1797225264986.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797225264986.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "A elección / Personalizado",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
+  },
+  {
+    "key": "custom_1797225306600",
+    "name": "Santa Ana y San Joaquín — Escultura Clásica 3D",
+    "desc": "Un homenaje entrañable a los abuelos de Jesús, patronos de la familia y de los abuelos. Escultura impresa en 3D con extraordinario nivel de detalle: Santa Ana enseñando las Escrituras a la pequeña Virgen María en oración y San Joaquín acompañando con sus palomas. Una pieza emotiva y única para regalar a los abuelos o lucir en tu hogar. ¡Consultá tamaños, colores y acabados!",
+    "price": 0,
+    "collectionId": "arte-sacro",
+    "collectionName": "Arte Sacro",
+    "categoryBadge": "Arte Sacro 3D",
+    "photo": "images/uploads/custom_image_custom_1797225306600.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797225306600.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "A elección / Personalizado",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
+  },
+  {
+    "key": "custom_1797225355006",
+    "name": "Medalla de Jesús — Relieve Escultórico 3D",
+    "desc": "Un bajorrelieve impactante que captura toda la serenidad y fuerza del rostro de Jesús. Medallón circular impreso en 3D con altísima definición en cada rasgo, marco ornamentado y canto estriado. Ideal para exhibir en un atril, colgar en tu pared o regalar como pieza de fe y arte. ¡Consultá diámetros y acabados metálicos o marfil!",
+    "price": 0,
+    "collectionId": "arte-sacro",
+    "collectionName": "Arte Sacro",
+    "categoryBadge": "Relieve Sacro 3D",
+    "photo": "images/uploads/custom_image_custom_1797225355006.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797225355006.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "Bronce / Oro / A elección",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
+  },
+  {
+    "key": "custom_1797225444882",
+    "name": "San Judas Tadeo — Escultura Coleccionable 3D",
+    "desc": "El santo patrono de las causas difíciles y desesperadas, representado con toda su simbología tradicional: su manto verde de esperanza, el medallón con el rostro de Jesús en el pecho, el báculo y la llama del Espíritu Santo. Escultura impresa en 3D ideal para tu altar o para regalar esperanza y fe a quien más lo necesita. ¡Consultá tamaños, colores y acabados!",
+    "price": 0,
+    "collectionId": "arte-sacro",
+    "collectionName": "Arte Sacro",
+    "categoryBadge": "Arte Sacro 3D",
+    "photo": "images/uploads/custom_image_custom_1797225444882.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797225444882.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "A elección / Personalizado",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
