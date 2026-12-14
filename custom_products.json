@@ -582,5 +582,29 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "custom_1797225747217",
+    "name": "Llavero Espíritu Santo & Cruz — Diseño Tricolor 3D",
+    "desc": "Un recuerdo lleno de luz, fe y elegancia para llevar siempre con vos. Llavero impreso en 3D con relieve multicolor (negro, dorado y blanco) que combina la Paloma del Espíritu Santo, la Cruz y flores delicadas. Ideal como souvenir personalizado para Comuniones, Confirmaciones, Bautismos y eventos religiosos. ¡Consultá por cantidad y combinaciones de colores!",
+    "price": 0,
+    "collectionId": "llaveros-souvenirs",
+    "collectionName": "Llaveros & Souvenirs",
+    "categoryBadge": "Llaveros & Souvenirs 3D",
+    "photo": "images/uploads/custom_image_custom_1797225747217.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797225747217.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "Negro / Dorado / Blanco",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
