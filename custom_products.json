@@ -366,5 +366,29 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "custom_1797210363000",
+    "name": "Busto de Sócrates — Escultura Clásica 3D",
+    "desc": "Dale un toque de sabiduría y elegancia clásica a tu escritorio, biblioteca o estudio. Busto de Sócrates impreso en 3D con un nivel de detalle escultórico impresionante en cada rasgo y pliegue de su túnica. Una pieza decorativa única, ideal para amantes de la filosofía, la historia y el diseño clásico. ¡Consultá tamaños, colores y acabados disponibles!",
+    "price": 0,
+    "collectionId": "coleccionables-arte",
+    "collectionName": "Coleccionables & Arte",
+    "categoryBadge": "Escultura Clásica 3D",
+    "photo": "images/uploads/custom_image_custom_1797210363000.png",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797210363000.png",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA",
+      "color": "S/C",
+      "friendlyColor": "A elección / Personalizado",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
