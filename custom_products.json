@@ -414,5 +414,29 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "custom_1797224889989",
+    "name": "María Auxiliadora — Escultura Coleccionable 3D",
+    "desc": "Llevá la protección y la ternura de María Auxiliadora a tu hogar. Escultura impresa en 3D con exquisito nivel de detalle: la Virgen con el Niño Jesús en brazos, sus coronas doradas, el cetro real y los pliegues delicados de su manto celeste y túnica rosa. Ideal para tu altar, capilla familiar o como un regalo cargado de fe y devoción. ¡Consultá tamaños, colores y acabados disponibles!",
+    "price": 0,
+    "collectionId": "arte-sacro",
+    "collectionName": "Arte Sacro",
+    "categoryBadge": "Arte Sacro 3D",
+    "photo": "images/uploads/custom_image_custom_1797224889989.png",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797224889989.png",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "A elección / Personalizado",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
