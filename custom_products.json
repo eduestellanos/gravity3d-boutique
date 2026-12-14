@@ -606,5 +606,29 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "custom_1797225788685",
+    "name": "Crucifijos con Base — Acabado Mármol 3D (Souvenirs & Por Mayor)",
+    "desc": "Crucifijos escultóricos con base de apoyo, impresos en 3D con elegante acabado efecto mármol y gran definición en cada detalle. Ideales para souvenirs de Primera Comunión, Confirmación, Bautismo, parroquias o para tu mesa de luz y altar. Hacemos pedidos por unidad y por cantidad. ¡Consultá tamaños, colores y disponibilidad!",
+    "price": 0,
+    "collectionId": "arte-sacro",
+    "collectionName": "Arte Sacro",
+    "categoryBadge": "Arte Sacro 3D",
+    "photo": "images/uploads/custom_image_custom_1797225788685.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797225788685.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA Mármol",
+      "color": "S/C",
+      "friendlyColor": "Efecto Mármol / A elección",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
