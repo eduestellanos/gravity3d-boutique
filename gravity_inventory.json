@@ -4,8 +4,8 @@
     "consumo_p1s_kw_h": 0.14,
     "amortizacion_h_ars": 200,
     "precios_por_gramo": {
-      "PETG": 20,
-      "PLA": 28,
+      "PETG": 30,
+      "PLA": 22,
       "ABS": 35
     },
     "margen_purga": 0.05
@@ -16,7 +16,7 @@
       "Color": "Beige",
       "Marca": "GST3D",
       "Stock Inicial": 500,
-      "Consumo": 899.31,
+      "Consumo": 1416.96,
       "Stock Actual": 190.79,
       "Estado": "⚠️ Sin Stock",
       "StockActual": 0
@@ -35,9 +35,10 @@
       "Color": "Space Grey",
       "Marca": "GST3D",
       "Stock Inicial": 500,
-      "Consumo": 94.72,
+      "Consumo": 1478.62,
       "Stock Actual": 405.28,
-      "Estado": "✅ Óptimo"
+      "Estado": "⚠️ Sin Stock",
+      "StockActual": 0
     },
     {
       "Material": "PETG",
@@ -71,9 +72,10 @@
       "Color": "Blue",
       "Marca": "GST3D",
       "Stock Inicial": 800,
-      "Consumo": 158.63,
+      "Consumo": 214.28,
       "Stock Actual": 641.37,
-      "Estado": "✅ Óptimo"
+      "Estado": "✅ Óptimo",
+      "StockActual": 585.72
     },
     {
       "Material": "PETG",
