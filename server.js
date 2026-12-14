@@ -70,6 +70,20 @@ const server = http.createServer((req, res) => {
                 if (fs.existsSync(cpPath)) {
                     customProducts = JSON.parse(fs.readFileSync(cpPath, 'utf8'));
                 }
+                // Si DATA_DIR es un disco persistente separado (ej. Render), combinar productos nuevos publicados en el repo Git
+                if (path.resolve(DATA_DIR) !== path.resolve(__dirname)) {
+                    const repoCpPath = path.join(__dirname, 'custom_products.json');
+                    if (fs.existsSync(repoCpPath)) {
+                        const repoProducts = JSON.parse(fs.readFileSync(repoCpPath, 'utf8'));
+                        const existingKeys = new Set(customProducts.map(p => p.key));
+                        for (const rp of repoProducts) {
+                            if (!existingKeys.has(rp.key)) {
+                                customProducts.push(rp);
+                                existingKeys.add(rp.key);
+                            }
+                        }
+                    }
+                }
                 if (fs.existsSync(ciPath)) {
                     customImages = JSON.parse(fs.readFileSync(ciPath, 'utf8'));
                 }
@@ -251,6 +265,15 @@ const server = http.createServer((req, res) => {
             res.writeHead(403, { 'Content-Type': 'text/html; charset=utf-8' });
             res.end('<h1>403 - Acceso Prohibido</h1><p>No tienes permiso para acceder a este recurso.</p>', 'utf-8');
             return;
+        }
+
+        // Respaldo: si la imagen fue publicada vía Git en el repo (__dirname) y no está en el disco DATA_DIR
+        if (!fs.existsSync(filePath) && path.resolve(DATA_DIR) !== path.resolve(__dirname)) {
+            const repoUploadsDir = path.resolve(__dirname, 'images', 'uploads');
+            const repoFilePath = path.resolve(repoUploadsDir, relativePath);
+            if (repoFilePath.startsWith(repoUploadsDir) && fs.existsSync(repoFilePath)) {
+                filePath = repoFilePath;
+            }
         }
     } else {
         const publicDir = path.resolve(__dirname);
