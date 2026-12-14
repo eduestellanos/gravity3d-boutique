@@ -200,31 +200,6 @@
     }
   },
   {
-    "key": "custom_1794830705654",
-    "name": "Sagrada Familia",
-    "desc": "SAGRADA FAMILIA DE BELÉN: LA TRADICIÓN DEL PESEBRE UNIDA A LA PRECISIÓN 3D\n\nDesde aquella primera noche en Belén y la histórica representación de San Francisco de Asís en Greccio en 1223, el pesebre es el corazón espiritual de cada hogar en Navidad. En Gravity 3D transformamos esa devoción en una pieza escultórica única, fabricada mediante modelado digital e impresión 3D de alta precisión, disponible tanto en acabado PLA Blanco Marfil como policromada a mano.",
-    "price": 0,
-    "collectionId": "arte-sacro",
-    "collectionName": "Arte Sacro",
-    "categoryBadge": "Tecnología PETG",
-    "photo": "images/uploads/custom_image_custom_1794830705654.jpg",
-    "slicerPhoto": "images/uploads/custom_image_custom_1794830705654.jpg",
-    "telemetry": {
-      "weight": 0,
-      "hours": 0,
-      "minutes": 0,
-      "material": "PETG",
-      "color": "Space Grey",
-      "friendlyColor": "Space Grey",
-      "margin": 1.65,
-      "filamentCost": 0,
-      "energyCost": 0,
-      "amortCost": 0,
-      "netCost": 0,
-      "manualPrice": null
-    }
-  },
-  {
     "key": "custom_1780011126365",
     "name": "Especiero de Pared",
     "desc": "Sencillo estante para especias para una mejor organización de la cocina. Cada sección alberga dos frascos de especias y se puede montar en la pared con 2 tornillos para paneles de yeso #4. (98*125*50)",
