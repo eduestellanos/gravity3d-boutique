@@ -367,5 +367,29 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "custom_1797209589852",
+    "name": "Figura Coleccionable Cantante Urbano / Rock — Edición Escenario",
+    "desc": "Pura actitud de escenario directo a tu colección. Figura coleccionable impresa en 3D con increíble nivel de detalle: campera de cuero abierta, anteojos oscuros, doble cadena lateral, borcegos y micrófono en mano sobre base circular de exhibición. Ideal para decorar tu escritorio, estudio musical o sorprender con un regalo único. ¡Consultá tamaños, colores y acabados personalizados!",
+    "price": 0,
+    "collectionId": "coleccionables-arte",
+    "collectionName": "Coleccionables & Arte",
+    "categoryBadge": "Edición Coleccionista 3D",
+    "photo": "images/uploads/custom_image_custom_1797209589852.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797209589852.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "A elección / Personalizado",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
