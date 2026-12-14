@@ -75,11 +75,13 @@ const server = http.createServer((req, res) => {
                     const repoCpPath = path.join(__dirname, 'custom_products.json');
                     if (fs.existsSync(repoCpPath)) {
                         const repoProducts = JSON.parse(fs.readFileSync(repoCpPath, 'utf8'));
-                        const existingKeys = new Set(customProducts.map(p => p.key));
+                        const productIndexByKey = new Map(customProducts.map((p, idx) => [p.key, idx]));
                         for (const rp of repoProducts) {
-                            if (!existingKeys.has(rp.key)) {
+                            if (productIndexByKey.has(rp.key)) {
+                                customProducts[productIndexByKey.get(rp.key)] = rp;
+                            } else {
+                                productIndexByKey.set(rp.key, customProducts.length);
                                 customProducts.push(rp);
-                                existingKeys.add(rp.key);
                             }
                         }
                     }
