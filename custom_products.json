@@ -1662,5 +1662,29 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "custom_1797504327240",
+    "name": "San José Dormido — Clásico con Aureola 3D",
+    "desc": "El modelo clásico y más querido de la devoción a San José Dormido: dejá tus pedidos, sueños e intenciones bajo su imagen mientras descansa en paz. Escultura impresa en 3D con exquisito detalle en su túnica verde, manto ocre, almohada blanca y aureola dorada. Ideal para tu mesa de luz, escritorio o como un regalo lleno de fe y esperanza. ¡Consultá tamaños, colores y acabados!",
+    "price": 0,
+    "collectionId": "arte-sacro",
+    "collectionName": "Arte Sacro",
+    "categoryBadge": "Arte Sacro 3D",
+    "photo": "images/uploads/custom_image_custom_1797504327240.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1797504327240.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "A elección / Policromado",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
