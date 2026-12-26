@@ -1902,5 +1902,125 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "batch3_porta_sahumerio_flor",
+    "name": "Porta Sahumerio Flor Minimalista — Diseño Pastel 3D",
+    "desc": "Delicado, moderno y súper práctico para tus momentos de relax. Porta sahumerio impreso en 3D con forma de flor de 6 pétalos que recoge toda la ceniza sin ensuciar tus muebles. Disponible en tonos pastel, efecto mármol y el color que mejor combine con tu casa. ¡Consultá colores disponibles!",
+    "price": 0,
+    "collectionId": "cocina-hogar",
+    "collectionName": "Cocina & Hogar",
+    "categoryBadge": "Decoración Zen 3D",
+    "photo": "images/uploads/custom_image_batch3_porta_sahumerio_flor.jpg",
+    "slicerPhoto": "images/uploads/custom_image_batch3_porta_sahumerio_flor.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "Celeste Mármol / Lila / A elección",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
+  },
+  {
+    "key": "batch3_cierra_bolsas_vertedor",
+    "name": "Cierra Bolsas con Pico Vertedor a Rosca — Cocina 3D",
+    "desc": "¡Olvidate de las bolsas abiertas que se humedecen o se vuelcan! Este ingenioso cierra bolsas impreso en 3D sella herméticamente paquetes de café, yerba, cereales, legumbres o snacks y suma una tapa a rosca para servir limpio y rápido sin sacar el broche. ¡Consultá colores y packs por cantidad!",
+    "price": 0,
+    "collectionId": "cocina-hogar",
+    "collectionName": "Cocina & Hogar",
+    "categoryBadge": "Organización Cocina 3D",
+    "photo": "images/uploads/custom_image_batch3_cierra_bolsas_vertedor.jpg",
+    "slicerPhoto": "images/uploads/custom_image_batch3_cierra_bolsas_vertedor.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "Verde / Azul / Coral / Amarillo",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
+  },
+  {
+    "key": "batch3_bailarina_magica_extensible",
+    "name": "Bailarina Mágica Extensible — Fidget Espiral 3D",
+    "desc": "¡Una magia visual que se despliega en tus manos! Bailarina impresa en 3D cuya falda geométrica en espiral pasa de quedar totalmente plana a desplegarse en volumen con un solo movimiento. Ideal como objeto antiestrés, adorno original o regalo encantador para amantes de la danza. ¡Consultá combinaciones de colores!",
+    "price": 0,
+    "collectionId": "coleccionables-arte",
+    "collectionName": "Coleccionables & Arte",
+    "categoryBadge": "Antiestrés & Fidget 3D",
+    "photo": "images/uploads/custom_image_batch3_bailarina_magica_extensible.jpg",
+    "slicerPhoto": "images/uploads/custom_image_batch3_bailarina_magica_extensible.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "Silk Celeste & Violeta / A elección",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
+  },
+  {
+    "key": "batch3_rana_lengua_telescopica",
+    "name": "Rana con Lengua Telescópica — Juguete Fidget 3D",
+    "desc": "¡Diversión asegurada para chicos y grandes! Simpática rana impresa en 3D con mango ergonómico y lengua espiral telescópica que sale disparada y vuelve a guardarse al instante. Súper resistente, liviana y colorida: ideal para regalar, souvenirs de cumpleaños o jugar sin parar. ¡Consultá colores y pedidos por cantidad!",
+    "price": 0,
+    "collectionId": "coleccionables-arte",
+    "collectionName": "Coleccionables & Arte",
+    "categoryBadge": "Juguetes & Fidget 3D",
+    "photo": "images/uploads/custom_image_batch3_rana_lengua_telescopica.jpg",
+    "slicerPhoto": "images/uploads/custom_image_batch3_rana_lengua_telescopica.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "Verde & Rojo / A elección",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
+  },
+  {
+    "key": "batch3_estuche_octogonal_sahumerios",
+    "name": "Estuche Octogonal Porta Sahumerios con Tapa a Rosca — 3 Tamaños 3D",
+    "desc": "Guardá tus sahumerios protegidos, ordenados y con todo su aroma intacto. Estuche octogonal impreso en 3D con tapa a rosca de ajuste preciso, disponible en 3 tamaños para adaptarse a todo tipo de varillas. Ideal para llevar de viaje o tener tu rincón zen siempre impecable. ¡Consultá medidas y colores!",
+    "price": 0,
+    "collectionId": "cocina-hogar",
+    "collectionName": "Cocina & Hogar",
+    "categoryBadge": "Decoración Zen 3D",
+    "photo": "images/uploads/custom_image_batch3_estuche_octogonal_sahumerios.jpg",
+    "slicerPhoto": "images/uploads/custom_image_batch3_estuche_octogonal_sahumerios.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "Negro / Verde Oliva / Arena",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
