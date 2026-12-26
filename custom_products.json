@@ -1686,5 +1686,29 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "custom_1798280911868",
+    "name": "Porta Sahumerio Pescador en Bote — Diseño Zen 3D",
+    "desc": "Convertí cada sahumerio en una escena de calma total. Este original porta sahumerio impreso en 3D simula un pescador sereno en su canoa rústica, donde la varilla se convierte en la caña de pescar y el bote recoge prolijamente toda la ceniza sin ensuciar tus muebles. Ideal para living, escritorio, espacios de meditación o como un regalo distinto y súper original. ¡Consultá colores y acabados disponibles!",
+    "price": 0,
+    "collectionId": "cocina-hogar",
+    "collectionName": "Cocina & Hogar",
+    "categoryBadge": "Decoración Zen 3D",
+    "photo": "images/uploads/custom_image_custom_1798280911868.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1798280911868.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "A elección / Efecto Piedra o Madera",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
