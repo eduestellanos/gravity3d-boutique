@@ -1710,5 +1710,29 @@
       "amortCost": 0,
       "netCost": 0
     }
+  },
+  {
+    "key": "custom_1798281080443",
+    "name": "Porta Sahumerio Monkey D. Luffy (One Piece) — 3D",
+    "desc": "¿Fan de One Piece? Sumá al futuro Rey de los Piratas a tu habitación o escritorio con este original porta sahumerio de Luffy impreso en 3D. Sentado sobre una roca con su icónico sombrero de paja y sonrisa inconfundible, sostiene tu sahumerio favorito con toda la onda. Disponible en blanco minimalista o en el color que elijas. ¡Consultá tamaños y acabados!",
+    "price": 0,
+    "collectionId": "coleccionables-arte",
+    "collectionName": "Coleccionables & Arte",
+    "categoryBadge": "Anime & Coleccionables 3D",
+    "photo": "images/uploads/custom_image_custom_1798281080443.jpg",
+    "slicerPhoto": "images/uploads/custom_image_custom_1798281080443.jpg",
+    "telemetry": {
+      "weight": 0,
+      "hours": 0,
+      "minutes": 0,
+      "material": "PLA+",
+      "color": "S/C",
+      "friendlyColor": "Blanco / A elección",
+      "margin": 1.6,
+      "filamentCost": 0,
+      "energyCost": 0,
+      "amortCost": 0,
+      "netCost": 0
+    }
   }
 ]
